@@ -1,0 +1,4 @@
+New 'Triangle' : Base-> 87.8638 and height-> 33.4691 it has 1470.36 m² of Area
+New 'Triangle' : Base-> 71.5113 and height-> 61.1383 it has 2186.04 m² of Area
+New 'Triangle' : Base-> 62.3842 and height-> 18.8937 it has 589.334 m² of Area
+New 'Triangle' : Base-> 83.9606 and height-> 98.7254 it has 4144.52 m² of Area

@@ -1,0 +1,17 @@
+New 'Triangle' : Base-> 34.0895 and height-> 47.877 it has 816.051 m² of Area
+New 'Triangle' : Base-> 59.6779 and height-> 10.4099 it has 310.619 m² of Area
+New 'Triangle' : Base-> 11.1013 and height-> 59.7159 it has 331.463 m² of Area
+New 'Triangle' : Base-> 61.0044 and height-> 12.3147 it has 375.626 m² of Area
+New 'Triangle' : Base-> 24.7658 and height-> 47.8443 it has 592.453 m² of Area
+New 'Triangle' : Base-> 78.6869 and height-> 93.4147 it has 3675.26 m² of Area
+New 'Triangle' : Base-> 55.5228 and height-> 60.1834 it has 1670.77 m² of Area
+New 'Triangle' : Base-> 56.1322 and height-> 55.0856 it has 1546.04 m² of Area
+New 'Triangle' : Base-> 83.7082 and height-> 90.4983 it has 3787.73 m² of Area
+New 'Triangle' : Base-> 73.2919 and height-> 68.9825 it has 2527.93 m² of Area
+New 'Triangle' : Base-> 62.357 and height-> 68.5752 it has 2138.07 m² of Area
+New 'Triangle' : Base-> 34.5846 and height-> 41.0775 it has 710.325 m² of Area
+New 'Triangle' : Base-> 79.1379 and height-> 45.2708 it has 1791.32 m² of Area
+New 'Triangle' : Base-> 19.2848 and height-> 87.9792 it has 848.332 m² of Area
+New 'Triangle' : Base-> 37.0127 and height-> 53.5086 it has 990.249 m² of Area
+New 'Triangle' : Base-> 20.9042 and height-> 44.3591 it has 463.645 m² of Area
+New 'Triangle' : Base-> 52.4218 and height-> 95.6661 it has 2507.49 m² of Area
